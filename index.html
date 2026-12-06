@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Ashutosh Lembhe | Java & Systems Engineer</title>
+  <meta name="description" content="Ashutosh Lembhe — software engineer working with Java, Spring Boot, distributed systems, AI and high-performance computing. Explore projects, research and professional experience.">
+  <meta property="og:title" content="Ashutosh Lembhe | Java & Systems Engineer">
+  <meta property="og:description" content="Java at the core. Systems at scale. Explore my engineering work, projects and research.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#101513">
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./content.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Ashutosh Lembhe home"><span class="monogram">al.</span><span>Ashutosh Lembhe</span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav id="navigation" aria-label="Main navigation">
+      <a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a>
+    </nav>
+    <div class="header-actions"><button class="theme-toggle" aria-label="Switch to light theme" title="Switch theme"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></button><a class="button button-small" href="#contact">Let’s talk</a></div>
+  </header>
+  <main id="main">
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Software engineer · Java & distributed systems</p>
+        <h1 id="hero-title">Java at the core.<br><span>Systems at scale.</span></h1>
+        <p class="hero-description">I’m Ashutosh. I build backend services, connect distributed systems, and explore what makes software run faster—from Spring Boot applications to HPC and AI workloads.</p>
+        <div class="hero-actions"><a class="button" href="#projects">Explore my work</a><a class="text-link" href="./assets/Ashutosh_Lembhe_CV.pdf" download>Download CV</a></div>
+        <div class="hero-footnote"><span class="tiny-cross" aria-hidden="true">+</span> Java · Spring Boot · Kafka · Parallel computing</div>
+      </div>
+      <div class="system-visual" aria-label="Interactive overview of my engineering focus">
+        <div class="visual-heading"><span class="eyebrow">Inside my engineering toolkit</span><span class="visual-symbol" aria-hidden="true">✳</span></div>
+        <div class="system-stage" aria-hidden="true">
+          <div class="orbital orbital-one"></div><div class="orbital orbital-two"></div>
+          <div class="circuit circuit-a"></div><div class="circuit circuit-b"></div><div class="circuit circuit-c"></div>
+          <div class="satellite satellite-a" id="sat-a">REST APIs</div><div class="satellite satellite-b" id="sat-b">Kafka</div><div class="satellite satellite-c" id="sat-c">SQL</div>
+          <div class="chip-shadow"></div><div class="chip"><span class="chip-subtitle" id="chip-subtitle">BACKEND</span><strong id="chip-title">JAVA</strong><span class="chip-bottom" id="chip-bottom">Spring Boot</span></div>
+          <span class="coordinate coordinate-one">{ engineering }</span><span class="coordinate coordinate-two">build / connect / optimise</span>
+        </div>
+        <div class="focus-tabs" role="group" aria-label="Explore engineering areas"><button data-focus="java" aria-pressed="true">Java & backend</button><button data-focus="ai" aria-pressed="false">AI systems</button><button data-focus="hpc" aria-pressed="false">HPC & GPUs</button></div>
+        <p class="visual-caption" id="focus-caption" aria-live="polite">APIs, event-driven services and secure application architecture.</p>
+      </div>
+    </section>
+    <div class="credential-strip wrap"><p><strong>2 years</strong><span>enterprise delivery at Genpact</span></p><p><strong>MSc</strong><span>Software Engineering · University of Limerick</span></p><p><strong>HPC & AI</strong><span>research at JGU Mainz</span></p></div>
+
+    <section class="section wrap" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">Selected engineering work</p><h2 id="projects-title">From idea to implementation.</h2></div><a class="text-link" href="https://github.com/AshutoshLembhe" target="_blank" rel="noopener noreferrer">GitHub profile</a></div>
+      <div class="project-tools"><div class="filters" role="group" aria-label="Filter projects"><button data-filter="all" aria-pressed="true">All work</button><button data-filter="java" aria-pressed="false">Java & backend</button><button data-filter="ai" aria-pressed="false">AI & data</button><button data-filter="hpc" aria-pressed="false">HPC & GPUs</button></div><label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg><span class="sr-only">Search projects by name or technology</span><input id="project-search" type="search" placeholder="Search projects" autocomplete="off"></label></div>
+      <p class="project-count" id="project-count" aria-live="polite"></p>
+      <div class="project-grid" id="project-grid"></div>
+      <noscript><p>Java projects include <a href="https://github.com/AshutoshLembhe/Hospital-Management-System">Hospital Management System</a>, <a href="https://github.com/AshutoshLembhe/Home-Service-Marketplace-System">Home Service Marketplace</a> and <a href="https://github.com/AshutoshLembhe/Cross-Border-Systems-using-Kafka-Broker-Architecture-and-Hyper-ledger-Fabric">Secure Cross-Border Messaging</a>. Enable JavaScript for filters and case studies.</p></noscript>
+      <div class="github-explorer"><div><h3>More from my GitHub</h3><p>Explore the latest public repositories, directly from GitHub.</p></div><button class="button button-outline" id="load-repos">Load repositories</button><p class="github-status" id="github-status" role="status"></p><div id="github-repos" class="repo-list"></div></div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-title"><div class="wrap">
+      <div class="section-heading"><div><p class="eyebrow">Professional experience</p><h2 id="experience-title">Building with purpose.</h2></div><p class="section-intro">Enterprise software delivery.<br>Research grounded in measurement.</p></div>
+      <article class="experience-row"><div class="experience-meta"><span class="eyebrow">Aug 2022 – Aug 2024</span><h3>Genpact</h3><p>Pune, India</p></div><div class="experience-body"><span class="pill">Java & backend engineering</span><h3>Consultant · Software Development & Automation</h3><p>Built enterprise application components for financial-services workflows and supply-chain modernisation.</p><div class="work-columns"><div><h4>Federal Home Loan Bank Pittsburgh</h4><ul><li>Developed Java/Spring Boot components for multi-level approvals and process tracking.</li><li>Implemented REST controllers, service logic and persistence with JPA/Hibernate and JDBC Template.</li><li>Supported quality through JUnit/Mockito tests, documentation and post-deployment support.</li></ul></div><div><h4>Eaton</h4><ul><li>Contributed Spring Boot microservices for Ledger, Costverse and Project Creation.</li><li>Integrated REST APIs, Eureka service discovery, Kafka status updates and React/JavaScript interfaces.</li><li>Worked with Spring Security, OAuth 2.0, JWT and role-based access control.</li></ul></div></div><div class="tag-list"><span>Java</span><span>Spring Boot</span><span>Kafka</span><span>REST APIs</span><span>JPA / Hibernate</span><span>Spring Security</span><span>JUnit / Mockito</span></div></div></article>
+      <article class="experience-row"><div class="experience-meta"><span class="eyebrow">Apr – Oct 2026</span><h3>JGU Mainz</h3><p>Mainz, Germany</p></div><div class="experience-body"><span class="pill pill-blue">HPC & AI research</span><h3>Research Associate · HPC & AI Systems</h3><p>Studied how compute, memory, communication and storage shape parallel workloads on MOGON KI.</p><ul><li>Automated NAS Parallel Benchmark experiments with Slurm, OpenMPI and OpenMP, covering 1–256 MPI ranks and up to 128 OpenMP threads.</li><li>Measured LULESH OpenMP strong scaling: approximately 120 s on one thread and 12 s on 128 threads for a fixed 120³ mesh.</li><li>Investigated LULESH MPI build issues and IO500/Lustre run validity, retaining limitations alongside results.</li><li>Analysed LLM training capacity across A100, A40, MI250 and a documented private H100 node, including parallelism and checkpoint requirements.</li></ul><div class="tag-list"><span>Linux / Bash</span><span>Slurm</span><span>MPI / OpenMP</span><span>Python</span><span>GPU architecture</span><span>Lustre</span></div></div></article>
+    </div></section>
+
+    <section class="section wrap" id="power-platform" aria-labelledby="power-title"><div class="power-layout"><div><p class="eyebrow">A separate specialism</p><h2 id="power-title">Power Platform.<br>Practical impact.</h2><p class="section-intro">Delivered alongside my software development work at Genpact, August 2022–August 2024.</p><a class="text-link" href="https://learn.microsoft.com/en-us/users/ashutoshlembhe-3556/credentials/659ad3426d8dcfc5" target="_blank" rel="noopener noreferrer">Microsoft PL-200 credential</a></div><div class="power-content"><div class="impact-metrics"><div><strong>25+</strong><span>Cloud & Desktop workflows</span></div><div><strong>5,000+</strong><span>daily supply-chain app users</span></div><div><strong>90%</strong><span>processing-time improvement</span></div></div><div class="work-columns"><div><h3>Workflow automation</h3><p>Assessed 39 manual processes and contributed Power Automate workflows saving 30,240 minutes annually. Automated SharePoint operations across 100,000+ records with PowerShell and supported migration validation.</p></div><div><h3>Application modernisation</h3><p>Built a Dataverse model-driven Power App and replaced legacy flows with JavaScript and C# plugins. Used SQL concepts and FetchXML for retrieval, validation and business workflows.</p></div></div><div class="tag-list"><span>Power Apps</span><span>Power Automate</span><span>Dataverse / FetchXML</span><span>C# plugins</span><span>PowerShell</span><span>SharePoint</span><span>Power BI</span></div></div></div></section>
+
+    <section class="section research-section" id="research" aria-labelledby="research-title"><div class="wrap research-layout"><div><p class="eyebrow">Beyond the application layer</p><h2 id="research-title">Performance starts<br>with understanding<br><span>the system.</span></h2><p>From Java concurrency to GPU memory planning, I’m interested in the constraints that determine how a system actually performs.</p><a class="text-link" href="https://github.com/AshutoshLembhe/mogon-ki-hpc-benchmarks" target="_blank" rel="noopener noreferrer">Explore benchmark records</a></div><div class="research-details"><div class="research-item"><span class="eyebrow">GPU & LLM architecture</span><h3>Capacity before complexity.</h3><p>Analysed A100 SXM4 80 GB, A40 48 GB, MI250 128 GB and a documented H100 80 GB private node. Considered model states, activations, NVLink, InfiniBand, ZeRO partitioning and checkpoint I/O.</p><p class="note">Hardware-sizing analysis; separate from measured end-to-end GPU training.</p></div><div class="research-item"><span class="eyebrow">Measured CPU parallelism</span><h3>Reproducible experiments.</h3><div class="scaling-bars" role="img" aria-label="LULESH fixed 120 cubed mesh: one thread about 120 seconds; 128 threads about 12 seconds"><div><span>1 thread</span><i style="--bar:100%"></i><strong>120 s</strong></div><div><span>128 threads</span><i style="--bar:10%"></i><strong>12 s</strong></div></div><p class="note">Approximate LULESH OpenMP elapsed times. Fixed 120³ mesh, 100 iterations. Source: recorded MOGON KI runs.</p></div></div></div></section>
+
+    <section class="section wrap" id="skills" aria-labelledby="skills-title"><div class="section-heading"><div><p class="eyebrow">Technologies & methods</p><h2 id="skills-title">The tools behind the work.</h2></div></div><div class="skills-grid" id="skills-grid"></div></section>
+
+    <section class="section about-section wrap" id="about" aria-labelledby="about-title"><div class="about-copy"><p class="eyebrow">A little about me</p><h2 id="about-title">Curiosity across<br>the whole stack.</h2><p>I’m a software engineer with an MSc in Software Engineering from the University of Limerick and a background in Electrical and Electronics Engineering at VIT.</p><p>My work connects enterprise Java development, secure messaging, machine learning and high-performance computing. I enjoy turning complex requirements into clear designs, then testing how those designs behave.</p><div class="about-links"><a class="text-link" href="https://www.linkedin.com/in/ashutosh-lembhe-6b6b10159" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="text-link" href="https://scholar.google.com/citations?user=Ch_cq8gAAAAJ&hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a></div></div><div class="education"><article><span class="eyebrow">2024 – 2025</span><h3>MSc Software Engineering</h3><p>University of Limerick · Ireland</p><span class="grade">GPA 3.41 / 4</span></article><article><span class="eyebrow">2018 – 2022</span><h3>BE Electrical & Electronics Engineering</h3><p>Vellore Institute of Technology · India</p><span class="grade">GPA 8.62 / 10</span></article><div class="recognition"><strong>Recognition</strong><p>Genpact Customer Kudos & Bronze Cheers awards<br>Bosch–IEEE Hackathon 2021 · Third place</p></div></div></section>
+
+    <section class="section wrap publications" aria-labelledby="publications-title"><div class="section-heading"><div><p class="eyebrow">Published research</p><h2 id="publications-title">Ideas, shared.</h2></div><span class="muted">Three publications across disciplines</span></div><div id="publications-list"></div></section>
+
+    <section class="contact-section" id="contact" aria-labelledby="contact-title"><div class="wrap"><p class="eyebrow">Start a conversation</p><h2 id="contact-title">Let’s build<br><span>something useful.</span></h2><p>For software engineering opportunities, research conversations or project collaborations.</p><div class="contact-actions"><a class="button" href="mailto:ashutoshlembhe50@gmail.com">Email Ashutosh</a><button class="button button-outline" id="copy-email">Copy email</button><a class="text-link" href="https://www.linkedin.com/in/ashutosh-lembhe-6b6b10159" target="_blank" rel="noopener noreferrer">Connect on LinkedIn</a></div><p class="email-address">ashutoshlembhe50@gmail.com</p><p id="copy-status" role="status" class="copy-status"></p></div></section>
+  </main>
+  <footer class="wrap"><a class="brand" href="#home"><span class="monogram">al.</span><span>Ashutosh Lembhe</span></a><p>Java. Systems. A little curiosity.</p><a href="https://github.com/AshutoshLembhe" target="_blank" rel="noopener noreferrer">GitHub</a></footer>
+  <dialog id="project-dialog" aria-labelledby="dialog-title"><div class="dialog-header"><span class="eyebrow" id="dialog-category"></span><button class="dialog-close" aria-label="Close project details">Close <span aria-hidden="true">×</span></button></div><div id="dialog-content"></div></dialog>
+</body>
+</html>
