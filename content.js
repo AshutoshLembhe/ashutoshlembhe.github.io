@@ -61,6 +61,14 @@ window.PORTFOLIO = {
       outcome:'Architecture and capacity estimates for GPU workloads. These analyses are separate from measured end-to-end LLM training runs; no GPU benchmark speedup is claimed.'
     },
     {
+      id:'onnx',title:'ONNX coursework project',category:'ai',type:'course',kicker:'Completed · Udemy coursework',symbol:'ONNX',
+      description:'Completed an ONNX project through Udemy coursework as part of my continued learning in machine-learning systems.',
+      tags:['ONNX','Course project'],
+      problem:'Build practical familiarity with ONNX through a guided project.',
+      work:['Completed the ONNX project included in Udemy coursework.'],
+      outcome:'A completed course-based learning project. An independent public repository has not yet been published.'
+    },
+    {
       id:'rag',title:'LlamaRAG document assistant',category:'ai',kicker:'Generative AI · Retrieval',art:['PDF','Chroma','Llama 3'],repo:'LlamaRAG-Retrieval-Augmented-Generation-with-ChromaDB-Ollama-main',
       description:'A local question-answering pipeline that retrieves document passages before generating an answer with Llama 3.',
       tags:['Python','LangChain','ChromaDB','Ollama','Hugging Face'],
@@ -90,7 +98,7 @@ window.PORTFOLIO = {
     {title:'Java & backend',items:['Java','Spring Boot / Spring Framework','JPA / Hibernate / JDBC','REST API design','Spring Security / OAuth 2.0 / JWT','JUnit / Mockito']},
     {title:'Distributed systems & data',items:['Apache Kafka','Eureka service discovery','Microservices','MySQL / PostgreSQL / SQL','Hyperledger Fabric','AES / ECDSA']},
     {title:'Languages & frontend',items:['C / C++ / C#','Python','JavaScript / React','Thymeleaf','PowerShell / Bash','.NET / WPF']},
-    {title:'AI & machine learning',items:['scikit-learn / XGBoost','PySpark / SparkSQL','Feature engineering / model evaluation','LangChain / RAG','Hugging Face embeddings','ChromaDB / Ollama']},
+    {title:'AI & machine learning',items:['scikit-learn / XGBoost','PySpark / SparkSQL','Feature engineering / model evaluation','LangChain / RAG','Hugging Face embeddings','ChromaDB / Ollama','ONNX (completed course project)']},
     {title:'HPC & performance',items:['Slurm / Linux','MPI / OpenMPI / OpenMP','ForkJoinPool / ExecutorService','NPB / LULESH / IO500','Lustre / scaling analysis','GPU memory & LLM capacity analysis']},
     {title:'Cloud, delivery & automation',items:['Docker / Kubernetes','Git / GitHub','Azure / AWS fundamentals','SonarQube / JMeter / OWASP ZAP','Power Apps / Power Automate / Dataverse','Power BI / SharePoint / FetchXML']}
   ],

@@ -46,7 +46,7 @@ Professional Java experience comes from **Ashutosh Lembhe CV.pdf**, uploaded to 
 
 The JPMorgan DOCX resume was recovered from the user's Downloads folder and used for the Java concurrency coursework. The Google and Microsoft variants have not been independently recovered. The newer October CV includes Java/Spring Boot professional experience and was used for the main employment copy.
 
-No ONNX repository or technical details were found in the accessible GitHub repositories or recovered resumes. An ONNX case study should be added to `content.js` once its source, stack, role and results are supplied. Do not invent ONNX performance figures or relabel the CPU benchmark suite as GPU work.
+The user confirmed completing an ONNX project through Udemy coursework and confirmed that there is no independent repository yet. The portfolio includes it as a completed course project. Course title, model/task, additional technologies and performance results were not supplied, so none are claimed. Further details can be added to the `onnx` record in `content.js`.
 
 GPU capacity research is explicitly labelled as analytical work. The LULESH timings are measured CPU OpenMP results. Invalid LULESH MPI and exploratory IO500 results are identified accurately in the case study.
 
